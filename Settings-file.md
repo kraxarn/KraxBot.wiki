@@ -7,23 +7,23 @@
 &nbsp;&nbsp;&nbsp;&nbsp; Steam Guard code from email <br>
 
 ### Login
-**LoginMode**
-	0: Username and password
-	1: Username, password and guard code
-	2: Username, password and sentryfile
-**State**
-	Login state, can be online, away, snooze or offline
-**PlayGame**
-	App ID of the game to play
+**LoginMode** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; 0: Username and password <br>
+&nbsp;&nbsp;&nbsp;&nbsp; 1: Username, password and guard code <br>
+&nbsp;&nbsp;&nbsp;&nbsp; 2: Username, password and sentryfile <br>
+**State** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; Login state, can be online, away, snooze or offline <br>
+**PlayGame** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; App ID of the game to play <br>
 
 ### Info
-**Version**
-	Bot version, for !ver
+**Version** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; Bot version, for !ver <br>
 
 ### Chats
-**Array**
-	Array for chats to join on startup
+**Array** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; Array for chats to join on startup <br>
 
 ### Commands
-**Commands**
-	List of all commands, true is enabled and false is disabled
+**Commands** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; List of all commands, true is enabled and false is disabled <br>
