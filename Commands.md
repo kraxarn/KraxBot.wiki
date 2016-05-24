@@ -1,4 +1,4 @@
-&nbsp;&nbsp;&nbsp;&nbsp; !ver <br>
+#### !ver
 Shows version info. <br>
 
 &nbsp;&nbsp;&nbsp;&nbsp; !id <br>
