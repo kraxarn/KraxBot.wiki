@@ -7,7 +7,7 @@ Prints your ID. <br>
 #### !lenny
 Prints a random lenny face. <br>
 
-### !random
+#### !random
 Prints a random person from the current chatroom. <br>
 (May be unstable in multi-user chats)
 
