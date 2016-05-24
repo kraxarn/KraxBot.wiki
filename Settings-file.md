@@ -1,10 +1,10 @@
 ### Userinfo
-**Username**
-&nbsp;&nbsp;&nbsp;&nbsp; Username of the Steam account
-**Password**
-&nbsp;&nbsp;&nbsp;&nbsp; Password of the Steam account
-**SteamGuard**
-&nbsp;&nbsp;&nbsp;&nbsp; Steam Guard code from email
+**Username** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; Username of the Steam account <br>
+**Password** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; Password of the Steam account <br>
+**SteamGuard** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; Steam Guard code from email <br>
 
 ### Login
 **LoginMode**
