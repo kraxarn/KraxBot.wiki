@@ -19,20 +19,20 @@ Searches the store for the entered game <br>
     Example <br>
 !store cave story
 
-    !nameof <br>
+&nbsp;&nbsp;&nbsp;&nbsp; !nameof <br>
 Searches Steam for a name to the given ID <br>
-    Example <br>
+&nbsp;&nbsp;&nbsp; Example <br>
 !nameof 440
 
-    !play <br>
+&nbsp;&nbsp;&nbsp;&nbsp; !play <br>
 Change game the bot should play <br>
-    Example <br>
+&nbsp;&nbsp;&nbsp; Example <br>
 !play 440
 
-!name
-    Prints your name and game if any
+&nbsp;&nbsp;&nbsp;&nbsp; !name
+Prints your name and game if any
     
-!leave
-    Leaves current chat
+&nbsp;&nbsp;&nbsp;&nbsp; !leave
+Leaves current chat
     
 This file will be updated as more commands are added
