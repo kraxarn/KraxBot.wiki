@@ -6,3 +6,4 @@
 * Port over !lenny command
 * Port over !games command
 * Port over !store command
+* Check for updates during start
